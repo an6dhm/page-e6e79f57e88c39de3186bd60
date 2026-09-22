@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ptkmh.cn/sitemap.xml

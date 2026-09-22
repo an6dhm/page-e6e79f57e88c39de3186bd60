@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "0017fae62760770db3cce925",
+  "owner": "an6dhm",
+  "repo": "page-e6e79f57e88c39de3186bd60",
+  "title": "ROCKET加速(ROCKET)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "e6e79f57e88c39de3186bd60",
+      "a": "ROCKET加速(ROCKET)",
+      "b": "2027最新官网",
+      "entity": "ROCKET加速(ROCKET)",
+      "brand": "ROCKET加速(ROCKET)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "27b8c5c0b2ebfe75f3f092d0c8bff384577496c71125e0745867add5c37176fd",
+      "content": {
+        "primary_entity": "ROCKET加速(ROCKET)",
+        "keyword1": "ROCKET加速(ROCKET)",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备选择对应客户端，订阅配置更顺畅。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选好套餐，再对照客户端文档完成订阅导入，即可开始使用。",
+          "AI_CLOSING_TITLE": "选对套餐，配置订阅",
+          "AI_DESCRIPTION": "，面向需要海外网络加速的用户提供多档订阅方案。基础版每月 100GB 流量，适合手机与平板等少量设备；旗舰版每月 300GB，支持 5 台设备同时在线，并针对游戏场景提供 IPLC 专线优化；团队版每月 1000GB，支持 20 台设备同时在线，适合多人协作环境。按年付可节省较多费用，订阅周期越长单月成本越低。用户可先确认日常设备数量与流量消耗，再对照套餐权益选择，并通过客户端文档完成订阅导入。",
+          "AI_FEATURES_INTRO": "从套餐选择、设备需求到订阅周期，三个角度帮助定位合适方案。",
+          "AI_FEATURES_TITLE": "选择与配置要点",
+          "AI_FEATURE_TEXT_1": "基础版适合 3 台以内设备与每月 100GB 流量，旗舰版覆盖 5 台设备与 300GB 流量并强化游戏加速，团队版面向 20 台设备与 1000GB 流量。",
+          "AI_FEATURE_TEXT_2": "手机、平板与电脑可分别配置客户端，同一账号在线设备数受套餐限制，多人共享前先核对设备数量上限。",
+          "AI_FEATURE_TEXT_3": "按月付灵活试用，按年付折算单月成本更低，长期使用可优先考虑年付方案。",
+          "AI_FEATURE_TITLE_1": "套餐档位区分",
+          "AI_FEATURE_TITLE_2": "设备数量规划",
+          "AI_FEATURE_TITLE_3": "订阅周期选择",
+          "AI_GUIDE_INTRO": "按选择服务、查看适配要求、配置订阅三步操作。",
+          "AI_GUIDE_TITLE": "三步完成订阅配置",
+          "AI_HERO_INTRO": "ROCKET加速提供基础版、旗舰版与团队版三档订阅，覆盖每月 100GB 到 1000GB 流量需求，支持多台设备同时在线。用户可根据设备数量、流量消耗与使用场景选择套餐，并在各平台客户端完成订阅导入。",
+          "AI_HERO_SUBTITLE": "多档套餐，适配多设备加速",
+          "AI_HIGHLIGHT_1": "基础版每月 100GB，支持 3 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版每月 300GB，支持 5 台设备",
+          "AI_HIGHLIGHT_3": "团队版每月 1000GB，支持 20 台设备",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年，可按流量与设备数对比选择。",
+          "AI_PLANS_TITLE": "三档套餐对比",
+          "AI_STEP_TEXT_1": "根据日常设备数量与每月流量消耗，在基础版、旗舰版、团队版中挑选合适档位。",
+          "AI_STEP_TEXT_2": "确认所用设备的系统类型与在线数量上限，查看对应客户端与套餐权益是否匹配。",
+          "AI_STEP_TEXT_3": "参照对应客户端的配置文档导入订阅，完成后即可在设备上使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "ROCKET加速套餐与客户端配置",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_TITLE": "常见疑问",
+          "AI_FAQ_QUESTION_1": "ROCKET加速支持哪些客户端？",
+          "AI_FAQ_ANSWER_1": "常见客户端包括Windows、macOS、Android、iOS等平台版本，具体按设备类型选择，导入订阅链接即可使用。",
+          "AI_FAQ_QUESTION_2": "套餐流量用完了怎么办？",
+          "AI_FAQ_ANSWER_2": "流量按月重置，若经常提前用完可升级至更高流量档位，如从基础版100GB升至旗舰版300GB。",
+          "AI_FAQ_QUESTION_3": "年付是否有优惠？",
+          "AI_FAQ_ANSWER_3": "按年付比月付更划算，基础版年付150元，旗舰版年付350元，团队版年付850元，相当于节省数月费用。",
+          "AI_FAQ_QUESTION_4": "团队版支持多少设备同时在线？",
+          "AI_FAQ_ANSWER_4": "团队版支持20台设备同时在线，并提供VIP专属高带宽节点和企业定制路由，适合小型团队使用。",
+          "AI_FAQ_QUESTION_5": "旗舰版的IPLC专线有什么优势？",
+          "AI_FAQ_ANSWER_5": "旗舰版包含IPLC专线节点，针对游戏加速优化，提供更稳定的低延迟连接，同时支持全节点原生流媒体解锁。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "ptkmh.cn",
+    "host": "ptkmh.cn"
+  },
+  "file_hashes": {
+    "index.html": "79d88a70aca0b51da8f9c15d6c76d012821696f852215eef529200c1b7992747",
+    "sitemap.xml": "2ed6d6be8fd2f510e1c9d6a652b64f6ae236d35959227d394af54b92e0c0160c",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "c66ece338a0b94298ed6ccf4c7afb937b03563a831bab654fee39563c583eb4f",
+    "robots.txt": "fab395a81d5e6d61113d5126fa1837c1cf993bc24a3780f3959380fdcf8fc5dd",
+    "cc779e91843ad14ab5d8fe3b904c6c0d.txt": "106ccde90b4aca27f240985be545552dea0eb1699125d1b8afc5eb3e19e950e0"
+  },
+  "revision": "d0c35bedbfb7610204f000fd3a01a9178fd21f159936276d15668679f1420abf"
+}
